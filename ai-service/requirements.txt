@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+faster-whisper
+transformers
+torch
+sentencepiece
+TTS
+pydub
+edge-tts

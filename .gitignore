@@ -1,0 +1,45 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+env/
+venv/
+.venv/
+venv-ai/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# React / Frontend Build
+build/
+dist/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Downloaded AI models or temp audio files if any are generated locally
+ai-service/models/
+*.mp3
+*.wav
+*.webm

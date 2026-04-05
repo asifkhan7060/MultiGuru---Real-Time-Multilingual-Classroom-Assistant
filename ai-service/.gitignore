@@ -1,0 +1,51 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+eggs/
+
+# Environment variables
+.env
+.env.local
+
+# AI model cache (downloaded automatically)
+*.bin
+*.safetensors
+*.onnx
+models/
+
+# Hugging Face cache
+.cache/
+
+# Temp files from audio processing
+*.webm
+*.wav
+*.mp3
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
